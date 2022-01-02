@@ -19,7 +19,7 @@ Just copy the script to your autoload folder (the default directory is `C:\Progr
 ## How to update a script?
 Download the latest script(s) and overwrite the original one(s). Reboot the Aegisub software(or rescan the autoload directory in the software) and you have completed the update.
 
-## Let have a first try!
+## Let's have a first try!
 Script required: C Font Resize.lua  
 step1: type `{\an5}example` in the AEG edit box.  
 step2: click `Automation > C Font Resizing(Mocha Deshaking)`  
@@ -56,6 +56,11 @@ step2: delete the corresponding `xml` file and then reopen your aegisub software
 # Contact Me
 If you meet any problem, open an issue.  
 
+
+
+# Scripts
+## [Font Resize](https://github.com/zhang-changwei/Automation-scripts-for-Aegisub/wiki/Font-Resize)  
+A script designed to minimize the shaking effect caused by the use of VSFilterMod.
 
 
 # 1. C Font Resize
