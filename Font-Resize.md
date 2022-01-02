@@ -1,0 +1,1 @@
+This script is designed to minimize the shaking effect caused by the use of VSFilterMod.
