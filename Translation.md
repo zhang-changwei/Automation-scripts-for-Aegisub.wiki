@@ -47,6 +47,8 @@ and you will get
         <dd>[Translation] the deviation value of tag in the last of the selected lines.</dd>
     <dt>Deviation (@float)</dt>
         <dd>[Smooth] the maximum deviation value of tag in the selected lines.</dd>
+    <dt>Accel (@float 0~inf)</dt>
+    <dt>Transverse (@float 0~inf)</dt>
     <dt>Index (@int Z+)</dt>
         <dd>[Translation/Smooth] If you have multiple assigned tag in one line, e.g. <code>fscx</code>, count the index of the one you are about to cope with, starting from 1. An example as follows.</dd>
         <dd><code>{\fs1(#1)\bord1\t(\shad1\fs2(#2))} text block 1 {\fs9(#3)} text block 2</code></dd>
