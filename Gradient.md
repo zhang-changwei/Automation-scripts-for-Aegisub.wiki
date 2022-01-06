@@ -18,9 +18,9 @@ step 3: select `append` from the dropdown, set `rule`: `11t`, and check the `c` 
 step 4: run the script.  
 and you will get
 ```
-1 {\c&H0000FF&}example
-2 {\c&H008080&}example
-3 {\c&H00FF00&}example
+1 {\an5\c&H0000FF&}example
+2 {\an5\c&H008080&}example
+3 {\an5\c&H00FF00&}example
 ```
 > What happened above? (FF + 00)/2 = 7F ≈ 80 which is the so-called interpolation.
 
